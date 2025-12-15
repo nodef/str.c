@@ -1,0 +1,21 @@
+{
+  "name": "str.c",
+  "version": "1.0.1",
+  "description": "str: yet another string library for C language; Maxim (2020).",
+  "keywords": [
+    "c",
+    "library",
+    "string",
+    "str"
+  ],
+  "homepage": "https://github.com/nodef/str.c#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/str.c/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/str.c.git"
+  },
+  "license": "BSD-3-Clause",
+  "main": "str.h"
+}
